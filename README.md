@@ -1,1 +1,3 @@
-# technica-0625
+# Qwyen
+UC Berkeley
+2030
